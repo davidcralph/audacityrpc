@@ -1,7 +1,11 @@
 # Directories
 .vscode/
 node_modules/
+target/
+dist/
 
 # Files
+*.dll
 yarn.lock
+bun.lock
 package-lock.json

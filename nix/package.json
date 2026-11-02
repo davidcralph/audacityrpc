@@ -1,0 +1,14 @@
+{
+  "private": true,
+  "name": "audacityrpc",
+  "author": "David Ralph",
+  "license": "MIT",
+  "scripts": {
+    "start": "node index.js",
+    "build": "bun build --compile index.js --outfile dist/audacityrpc"
+  },
+  "dependencies": {
+    "@xhayper/discord-rpc": "1.5.1",
+    "find-process": "1.4.4"
+  }
+}
